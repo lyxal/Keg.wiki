@@ -1,4 +1,4 @@
-
+The same conventions apply in [Tutorial](https://github.com/JonoCode9374/Keg/wiki/Tutorial).
 ## Program Flow
 ### `If` Statements
 As mentioned in the introduction, _Keg_ has a readable and intuative way of expressing `if` statements, `for` and `while` loops. The form of an `if` statement is:
