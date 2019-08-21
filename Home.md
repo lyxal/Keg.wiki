@@ -11,15 +11,6 @@ _Keg_ is a stack-based esolang with condensability as well as simplicity and rea
 * `>` in a code snippet means an input prompt
 * `>>>` in a code snippet means a command prompt
 
-## Design Principles
-The main inspiration for _Keg_ comes from a want of an esolang where only symbols count as commands and everything else is pushed onto the stack as a literal. This is why there are only 12 functions, 7 'keywords' and 8 operators. As such, this system allows for shorter programs where strings are involved (_uncompressed_ strings in Keg are usually 1-2 bytes shorter than their counterparts in other languages).
-
-Another design feature of _Keg_ is the look of `if` statements, `for` loops and `while` loops. These **structures** take on the form of:
-
-    B...B
-
-Where `B` is any of the three brackets (`(/)`, `[/]` or `{/}`) and `...` is any body of code
-
 ## The Basics
 Most tutorials show how to print the string `Hello, World!` , so that's what this tutorial will do as well. Here is a simple 21 byte program to achieve the goal.
 
@@ -114,70 +105,3 @@ If `n` isn't present, no items will be popped from the stack, and all code in th
 * There is also implicit input. If you use `^` and `:` on an empty stack, one line of input will be taken.
 
 * The next edit of the interpreter does not have -1's being pushed to the input.
-
-## Example Programs
-
-### Hello World, Further Golfed
-
-    Hello\, World\!
-
-### Cat Program
-
-    ^
-    
-### Fizzbuzz Program
-
-    0(d|1+:35*%0=[ zzubzziF(9|,)|:5%0=[ zzuB(5|,)|:3%0=[ zziF(5|,)|:. ,]]])
-   
-### 99 Bottles of Beer Program
-
-    c&(c|&:.& bottles of beer on the wall\, ^(!|,)&:.& bottles of beer\.91+^(!|,)Take one down\, pass it around\, ^(!|,)&1-&&:.& bottles of beer on the wall\.91+^(!|,))
-    
-### Quine
-
-    Q
-
-_This can be any series of alphabetical letters_
-
-## Command Glossary
-If the `^` or `:` commands tried to operate on an empty stack, an input will be taken (for shorter programs).
-
-|Command|Description|Usage|Notes|
-|------------|-------------|-------|-------|
-| `!` |  Pushes the length of the stack onto the stack |  `!` | |
-| `:` | Duplicates the last item on the stack | `:` | |
-| `_` | Removes the last item on the stack | `_` | |
-| `,` | Prints the last item on the stack as a character | `,` | |
-| `.` | Prints the last item on the stack as an integer | `.` | |
-| `?` | Gets input from the user | `?` | |
-| `'` | Left shifts the stack | `'` | |
-| `"` | Right shifts the stack | `"` | |
-| `~` | Pushes a random number onto the stack | `~` | The number will be between 0 and 32767 |
-| `^` | Reverses the stack | `^` | |
-| `$` | Swaps the top two items on the stack | `$` | |
-| `#` | Starts a comment | `#` | |
-| `\|` | Branches to the next section of a structure | `B...\|...B`| `B` is any one bracket type |
-| `\` | Escapes the next command, and pushes it as a string | `\<command>` | |
-| `&` | Gets/sets the register value | `&` | |
-| `@` | Define/call a function | `@ name ∆n∆ \| ...@` | |
-| `+` | Pops `x` and `y` and pushes `y` + `x` | `<value><value>+` | |
-| `-` | Pops `x` and `y` and pushes `y` - `x` | `<value><value>-` | |
-| `*` | Pops `x` and `y` and pushes `y` * `x` | `<value><value>*` | |
-| `/` | Pops `x` and `y` and pushes `y` / `x` | `<value><value>/` | Divison by zero gives an error |
-| `%` | Pops `x` and `y` and pushes `y` % `x` | `<value><value>%` | Divison by zero gives an error |
-| `<` | Pops `x` and `y` and pushes `y` < `x` | `<value><value><` | |
-| `>` | Pops `x` and `y` and pushes `y` > `x` | `<value><value>>` | |
-| `=` | Pops `x` and `y` and pushes `y` == `x` | `<value><value>=` | |
-| `0-9` | Pushes the given integer onto the stack | `<value>` | |
-| `a-z, A-Z` | Pushes the ascii value of the given character onto the stack | `<value>` | |
-
-## Extended command glossary
-These commands are added to Keg in order to make Keg programs shorter. These instructions can be implemented in Keg quite easily. These are NOT part of the official Keg. (From A__)
-
-|Command|Description|Usage|Notes&Implementation|
-|-------|-----------|-----|--------------------|
-|`ï`| Replaces the top of stack with all items from `top to 0`|`ï`| this is under EASCII, of course;<br/>```(:\|:1-)```|
-|`;`| Decrement the top of the stack | `;` | `1-` |
-|`É`| Exponentation |`Ẹ`| `# Unknown`|
-|`Š`| Sine function |`Š`| `# Unknown` |
-|`¿`| Friendly input |`¿`| `# Unknown` |
