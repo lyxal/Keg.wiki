@@ -1,4 +1,5 @@
 Keg has its own code-page. Currently it is a work-in-progress.
+
 |    | _0 | _1 | _2 | _3 | _4 | _5 | _6 | _7 | _8 | _9 | _A | _B | _C | _D | _E | _F |
 |----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|----|
 | 0_ | Á  | É  | Í  | Ó  | Ú  | À  | È  | Ì  | Ò  | Ù  | ė  |    |    |    |    |    |
@@ -8,7 +9,7 @@ Keg has its own code-page. Currently it is a work-in-progress.
 | 4_ | @  | A  | B  | C  | D  | E  | F  | G  | H  | I  | J  | K  | L  | M  | N  | O  |
 | 5_ | P  | Q  | R  | S  | T  | U  | V  | W  | X  | Y  | Z  | [  | \  | ]  | ^  | _  |
 | 6_ | `  | a  | b  | c  | d  | e  | f  | g  | h  | i  | j  | k  | l  | m  | n  | o  |
-| 7_ | p  | q  | r  | s  | t  | u  | v  | w  | x  | y  | z  | {  | |  | }  | ~  |    |
+| 7_ | p  | q  | r  | s  | t  | u  | v  | w  | x  | y  | z  | {  | \|  | }  | ~  |    |
 | 8_ |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |
 | 9_ |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |    |
 | A_ |    |    |    |    |    |    |    |    |    |    | NL |    |    |    |    |    |
