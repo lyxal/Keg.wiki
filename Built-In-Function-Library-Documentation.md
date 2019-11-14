@@ -33,10 +33,12 @@ Here will be all the docs for the many BFL libraries that exist
 Given the top two items on the stack, return the maximum of the two items
 
 **Cases**
-`    In -> Out`
-    `[1, 2] -> [2]`
-    `[-50, 30] -> [30]`
-    `[3.1, 3.2] -> [3.2]`
+
+    In -> Out
+    [1, 2] -> [2]
+    [-50, 30] -> [30]
+    [3.1, 3.2] -> [3.2]
+
 
 ## N
 
@@ -55,8 +57,8 @@ Given the top two items on the stack, return the maximum of the two items
 
 Pushes an empty stack onto the stack
 
-`    In -> Out`
-    `[] -> [[]]`
+    In -> Out
+    [] -> [[]]
 
 ## T
 
